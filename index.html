@@ -4,6 +4,8 @@
 <meta name="claude:search" content="A colorful bubble shooter game with 10 very hard levels, written in English. Players aim and shoot to match three bubbles, with a home page, level map, and selectable music and sound styles.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1b0b4a">
 </head><body>
 <section class="s on" id="home">
 <h1>Bubble<br>Jewels</h1><p>10 levels. Every level is a real test.</p>
@@ -28,4 +30,5 @@
 <div id="msg"><h2 id="mt"></h2><p id="mp"></p><button class="big" id="mb"></button><button class="g" id="mm">Level map</button></div>
 <script src="audio.js"></script>
 <script src="game.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body></html>
