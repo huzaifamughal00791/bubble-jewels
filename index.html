@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Bubble Jewels</title>
+<meta name="claude:search" content="A colorful bubble shooter game with 10 very hard levels, written in English. Players aim and shoot to match three bubbles, with a home page, level map, and selectable music and sound styles.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<section class="s on" id="home">
+<h1>Bubble<br>Jewels</h1><p>10 levels. Every level is a real test.</p>
+<button class="big" data-go="levels">Play</button>
+<button class="big g" data-go="opt">Sound & Music</button>
+<button class="big g" data-go="help">How to play</button>
+</section>
+<section class="s" id="levels"><h2>Choose a level</h2><div id="map"></div><button class="g" data-go="home">Back</button></section>
+<section class="s" id="opt"><h2>Sound & Music</h2>
+<p>Change music</p><div class="row" id="mus"></div>
+<label>Music volume<input type="range" id="mv" max="100"></label>
+<p>Change game sounds</p><div class="row" id="fx"></div>
+<label>Effects volume<input type="range" id="sv" max="100"></label>
+<button data-go="home">Back</button></section>
+<section class="s" id="help"><h2>How to play</h2>
+<p>Drag to aim and lift your finger to shoot. Match 3 bubbles of one color. Cutting off hanging clusters is your strongest move.</p>
+<p>Missed shots push the ceiling down. Stones never pop, they only fall. Clear all the colored bubbles. You can bounce shots off the walls.</p>
+<button data-go="home">Back</button></section>
+<section class="s" id="play">
+<div id="hud"><button class="g" data-go="levels">Menu</button><span id="info"></span><button id="swap">Swap</button></div>
+<canvas id="c" width="720" height="1120"></canvas></section>
+<div id="msg"><h2 id="mt"></h2><p id="mp"></p><button class="big" id="mb"></button><button class="g" id="mm">Level map</button></div>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body></html>
